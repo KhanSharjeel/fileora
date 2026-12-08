@@ -1,0 +1,22 @@
+FILEORA Document Processing Sample
+A benchmark document for format conversion and PDF manipulation.
+1. Overview & Capabilities
+FILEORA is designed to convert, compress, organize, and manage documents seamlessly. Every
+conversion preserves structure, headings, paragraphs, and content integrity without relying on
+deceptive file extension renaming.
+2. Technical Specifications
+Document parsing analyzes text runs, glyph coordinates, and page boundaries to reconstruct
+editable Word documents, vector PDF exports, and structured plain text data.
+
+-- 1 of 2 --
+
+Page 2: Tabular and Structured Data
+This second page verifies multi-page handling, page splitting, rotation, watermark placement, and
+pagination stamps across page boundaries.
+Summary of Test Scenarios:
+• PDF to Word (.docx) layout preservation
+• Word to PDF vector synthesis
+• Split PDF by page ranges (e.g. Page 1 or 2)
+• Watermark injection and custom rotation
+
+-- 2 of 2 --

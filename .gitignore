@@ -1,0 +1,4 @@
+# .gitignore
+node_modules/
+storage/
+.DS_Store

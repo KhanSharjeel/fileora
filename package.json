@@ -1,0 +1,40 @@
+{
+  "name": "fileora",
+  "version": "1.0.0",
+  "description": "FILEORA — Premium Online File Converter & Document Tools Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test/testServices.js",
+    "samples:gen": "node test/generateSamples.js"
+  },
+    \"build:exe\": \"pkg server.js --target node18-win-x64 --output fileora.exe\",
+  "keywords": [
+    "pdf-converter",
+    "word-to-pdf",
+    "pdf-to-word",
+    "merge-pdf",
+    "split-pdf",
+    "compress-pdf",
+    "document-processing"
+  ],
+  "author": "FILEORA Platform",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "archiver": "^8.0.0",
+    "cors": "^2.8.6",
+    "docx": "^9.15.1",
+    "express": "^5.3.0",
+    "mammoth": "^1.13.0",
+    "multer": "^2.5.0",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.20.2",
+    "sharp": "^0.35.5"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}

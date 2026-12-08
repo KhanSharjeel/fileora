@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FILEORA — Premium Online File Converter & Document Tools</title>
+  <meta name="description" content="Every file. Every format. One simple workspace. Convert, compress, organize, and manage documents with fast, private, and reliable tools.">
+  <meta name="keywords" content="PDF to Word, Word to PDF, Merge PDF, Split PDF, Compress PDF, JPG to PDF, PDF Converter, Document Tools">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/home.css">
+  <link rel="stylesheet" href="/css/animations.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="header">
+    <div class="container-wide header-container">
+      <a href="/" class="brand-link" aria-label="FILEORA Homepage">
+        <img src="/assets/logo.svg" alt="FILEORA Logo" class="brand-logo" width="160" height="38">
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="/tools" class="nav-link">All Tools</a></li>
+          <li><a href="/pdf-to-word" class="nav-link">PDF to Word</a></li>
+          <li><a href="/merge-pdf" class="nav-link">Merge PDF</a></li>
+          <li><a href="/compress-pdf" class="nav-link">Compress PDF</a></li>
+          <li><a href="/privacy" class="nav-link">Security & Privacy</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="header-search-btn" id="header-search-btn" aria-label="Search tools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Search tools...</span>
+          <kbd class="kbd-shortcut">Ctrl K</kbd>
+        </button>
+        <a href="/tools" class="btn btn-primary btn-md">Explore Tools</a>
+        <button type="button" class="mobile-menu-btn" aria-label="Open mobile navigation menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Fast, Private & Transparent Document Engine</span>
+        </div>
+
+        <h1 class="hero-title">
+          Every file. Every format.<br>
+          <span class="text-gradient">One simple workspace.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Convert documents, organize PDFs, and get your files into the format you need—with a cleaner, faster workflow.
+        </p>
+
+        <!-- Live Tool Search -->
+        <div class="hero-search-wrapper">
+          <div class="hero-search-bar">
+            <svg class="hero-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="hero-search-input" class="hero-search-input" placeholder="Search by tool name or format (e.g., Word, JPG, Merge)..." autocomplete="off">
+            <button type="button" id="hero-search-clear" class="hero-search-clear" aria-label="Clear search">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-tabs" role="tablist">
+          <button type="button" class="category-tab active" data-category="all" role="tab">All Tools</button>
+          <button type="button" class="category-tab" data-category="popular" role="tab">Popular</button>
+          <button type="button" class="category-tab" data-category="convert-from-pdf" role="tab">Convert from PDF</button>
+          <button type="button" class="category-tab" data-category="convert-to-pdf" role="tab">Convert to PDF</button>
+          <button type="button" class="category-tab" data-category="organize-pdf" role="tab">Organize PDF</button>
+          <button type="button" class="category-tab" data-category="compress-pdf" data-category-alt="security" role="tab">Compress & Security</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         POPULAR & CORE TOOLS GRID
+         ========================================== -->
+    <section class="container" style="padding-bottom: 2rem;">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Document Processing Tools</h2>
+          <p class="section-desc">Select a tool to launch its interactive workspace with real-time conversion.</p>
+        </div>
+        <a href="/tools" class="btn btn-outline btn-sm">View Directory &rarr;</a>
+      </div>
+
+      <div class="tools-grid" id="tools-grid">
+
+        <!-- 1. PDF to Word -->
+        <a href="/pdf-to-word" class="tool-card" data-category="convert-from-pdf" data-popular="true">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-docx">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <span class="badge badge-popular">Popular</span>
+          </div>
+          <h3 class="tool-card-title">PDF to Word</h3>
+          <p class="tool-card-desc">Convert PDF documents into editable Word DOCX files with paragraph and heading layout preservation.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">PDF &rarr; DOCX</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 2. Word to PDF -->
+        <a href="/word-to-pdf" class="tool-card" data-category="convert-to-pdf" data-popular="true">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-docx">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="12" y2="17"/></svg>
+            </div>
+            <span class="badge badge-popular">Popular</span>
+          </div>
+          <h3 class="tool-card-title">Word to PDF</h3>
+          <p class="tool-card-desc">Convert Microsoft Word documents (.docx) into crisp, print-ready vector PDF files.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">DOCX &rarr; PDF</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 3. Merge PDF -->
+        <a href="/merge-pdf" class="tool-card" data-category="organize-pdf" data-popular="true">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-merge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="M14 9l3 3-3 3"/></svg>
+            </div>
+            <span class="badge badge-popular">Popular</span>
+          </div>
+          <h3 class="tool-card-title">Merge PDF</h3>
+          <p class="tool-card-desc">Combine multiple PDF documents into a single organized file in your custom page order.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">Multiple &rarr; 1 PDF</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 4. Split PDF -->
+        <a href="/split-pdf" class="tool-card" data-category="organize-pdf" data-popular="true">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-split">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </div>
+            <span class="badge badge-popular">Popular</span>
+          </div>
+          <h3 class="tool-card-title">Split PDF</h3>
+          <p class="tool-card-desc">Extract selected page ranges (e.g. 1-3, 5) or separate every single page into an archive.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">PDF &rarr; Ranges/ZIP</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 5. Compress PDF -->
+        <a href="/compress-pdf" class="tool-card" data-category="compress-pdf" data-popular="true">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-compress">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            </div>
+            <span class="badge badge-popular">Popular</span>
+          </div>
+          <h3 class="tool-card-title">Compress PDF</h3>
+          <p class="tool-card-desc">Reduce file size through stream-level compaction while retaining crisp vector typography.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">Optimize Size</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 6. JPG to PDF -->
+        <a href="/jpg-to-pdf" class="tool-card" data-category="convert-to-pdf" data-popular="true">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-image">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <span class="badge badge-popular">Popular</span>
+          </div>
+          <h3 class="tool-card-title">JPG to PDF</h3>
+          <p class="tool-card-desc">Combine photos and JPEG images into a unified PDF with customizable orientation and margins.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">JPG &rarr; PDF</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 7. PNG to PDF -->
+        <a href="/png-to-pdf" class="tool-card" data-category="convert-to-pdf" data-popular="false">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-image">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+          </div>
+          <h3 class="tool-card-title">PNG to PDF</h3>
+          <p class="tool-card-desc">Convert PNG images to PDF while preserving transparency and pixel-sharp graphics.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">PNG &rarr; PDF</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 8. PDF to JPG -->
+        <a href="/pdf-to-jpg" class="tool-card" data-category="convert-from-pdf" data-popular="true">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-image">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <span class="badge badge-popular">Popular</span>
+          </div>
+          <h3 class="tool-card-title">PDF to JPG</h3>
+          <p class="tool-card-desc">Render each PDF page into high-resolution JPG images packaged individually or as a ZIP archive.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">PDF &rarr; Images</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 9. PDF to Text -->
+        <a href="/pdf-to-text" class="tool-card" data-category="convert-from-pdf" data-popular="false">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-docx">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="21" y1="10" x2="3" y2="10"/><line x1="21" y1="6" x2="3" y2="6"/><line x1="21" y1="14" x2="3" y2="14"/><line x1="21" y1="18" x2="3" y2="18"/></svg>
+            </div>
+          </div>
+          <h3 class="tool-card-title">PDF to Text</h3>
+          <p class="tool-card-desc">Extract raw text, paragraphs, and word metrics from text-based PDFs into an editable .txt file.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">PDF &rarr; TXT</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 10. Rotate PDF -->
+        <a href="/rotate-pdf" class="tool-card" data-category="organize-pdf" data-popular="false">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-merge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            </div>
+          </div>
+          <h3 class="tool-card-title">Rotate PDF</h3>
+          <p class="tool-card-desc">Rotate upside-down or sideways pages 90°, 180°, or 270° clockwise with immediate preview.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">Re-orient Pages</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 11. Watermark PDF -->
+        <a href="/watermark-pdf" class="tool-card" data-category="security" data-popular="false">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-security">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+          </div>
+          <h3 class="tool-card-title">Watermark PDF</h3>
+          <p class="tool-card-desc">Stamp custom diagonal text watermarks (e.g. Confidential or Draft) with transparency.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">Stamp Security</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 12. Add Page Numbers -->
+        <a href="/add-page-numbers" class="tool-card" data-category="edit-pdf" data-popular="false">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-merge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+          </div>
+          <h3 class="tool-card-title">Add Page Numbers</h3>
+          <p class="tool-card-desc">Add clean page numbers in "Page X of Y" or standard format with customizable positions.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">Paginate PDF</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 13. Organize PDF -->
+        <a href="/organize-pdf" class="tool-card" data-category="organize-pdf" data-popular="false">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-merge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+            </div>
+          </div>
+          <h3 class="tool-card-title">Organize PDF</h3>
+          <p class="tool-card-desc">Rearrange, reorder, or delete individual pages of your PDF document.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">Rearrange</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+        <!-- 14. Protect PDF -->
+        <a href="/protect-pdf" class="tool-card" data-category="security" data-popular="false">
+          <div class="tool-card-header">
+            <div class="tool-icon-wrapper icon-security">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+          </div>
+          <h3 class="tool-card-title">Protect PDF</h3>
+          <p class="tool-card-desc">Apply permission restrictions and document metadata protection.</p>
+          <div class="tool-card-footer">
+            <span class="format-pill">Secure Document</span>
+            <span class="tool-card-arrow">&rarr;</span>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Empty State -->
+      <div class="tools-empty" id="tools-empty">
+        <h3 class="tools-empty-title">No matching tools found</h3>
+        <p style="color: var(--color-text-muted);">Try searching for another term or click "All Tools" to view everything.</p>
+      </div>
+
+      <!-- Sample Test Interactive Banner -->
+      <div class="sample-test-banner">
+        <div class="sample-banner-text">
+          <h3>Test FILEORA with Benchmark Samples</h3>
+          <p>Want to see the conversion fidelity before uploading your personal documents? Launch our test workspace preloaded with multi-page samples.</p>
+        </div>
+        <div class="sample-banner-actions">
+          <a href="/pdf-to-word" class="btn btn-primary btn-md">Test PDF to Word</a>
+          <a href="/word-to-pdf" class="btn btn-secondary btn-md">Test Word to PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         HOW IT WORKS SECTION
+         ========================================== -->
+    <section class="how-it-works-section">
+      <div class="container">
+        <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+          <h2 class="section-title">How FILEORA Works</h2>
+          <p class="section-desc">A straightforward 3-step workflow designed for productivity.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3 class="step-title">Select Your Tool & Files</h3>
+            <p class="step-desc">Pick the tool you need and drag in your files or use our 1-click sample button. We validate content signatures instantly.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3 class="step-title">Configure Available Options</h3>
+            <p class="step-desc">Customize layout preferences, compression levels, page ranges, margins, or watermark opacity to suit your document.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3 class="step-title">Process & Download</h3>
+            <p class="step-desc">Our conversion engine executes real file transformations and delivers verified, high-fidelity files ready for download.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECURITY & ARCHITECTURE SECTION
+         ========================================== -->
+    <section class="security-section">
+      <div class="container">
+        <div style="text-align: center; max-width: 640px; margin: 0 auto;">
+          <h2 class="section-title">Built with Real File Security</h2>
+          <p class="section-desc">Our technical architecture prioritizes data privacy and automatic hygiene.</p>
+        </div>
+
+        <div class="security-grid">
+          <div class="security-item">
+            <div class="security-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3 class="security-title">True Conversion Engines</h3>
+            <p class="security-desc">We never pretend a file was converted by renaming its extension. Headings, paragraphs, vectors, and streams are properly synthesized.</p>
+          </div>
+
+          <div class="security-item">
+            <div class="security-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="security-title">Automatic 30-Minute Sweeps</h3>
+            <p class="security-desc">Uploaded and generated files are isolated in private directories with random UUIDs and permanently erased by automated sweep daemons.</p>
+          </div>
+
+          <div class="security-item">
+            <div class="security-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+            </div>
+            <h3 class="security-title">Zero Document Profiling</h3>
+            <p class="security-desc">We do not index, analyze, train on, or share your document contents. Your documents are your property, always.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/logo.svg" alt="FILEORA" width="150" height="36" style="margin-bottom: 0.75rem;">
+          <p>Every file. Every format. One simple workspace. The modern document platform built for speed, privacy, and precision.</p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Convert from PDF</div>
+          <ul class="footer-links">
+            <li><a href="/pdf-to-word" class="footer-link">PDF to Word</a></li>
+            <li><a href="/pdf-to-jpg" class="footer-link">PDF to JPG</a></li>
+            <li><a href="/pdf-to-text" class="footer-link">PDF to Text</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Convert to PDF</div>
+          <ul class="footer-links">
+            <li><a href="/word-to-pdf" class="footer-link">Word to PDF</a></li>
+            <li><a href="/jpg-to-pdf" class="footer-link">JPG to PDF</a></li>
+            <li><a href="/png-to-pdf" class="footer-link">PNG to PDF</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Organize & Edit</div>
+          <ul class="footer-links">
+            <li><a href="/merge-pdf" class="footer-link">Merge PDF</a></li>
+            <li><a href="/split-pdf" class="footer-link">Split PDF</a></li>
+            <li><a href="/rotate-pdf" class="footer-link">Rotate PDF</a></li>
+            <li><a href="/add-page-numbers" class="footer-link">Add Page Numbers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Security & Trust</div>
+          <ul class="footer-links">
+            <li><a href="/compress-pdf" class="footer-link">Compress PDF</a></li>
+            <li><a href="/watermark-pdf" class="footer-link">Watermark PDF</a></li>
+            <li><a href="/protect-pdf" class="footer-link">Protect PDF</a></li>
+            <li><a href="/privacy" class="footer-link">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 FILEORA. All rights reserved.</div>
+        <div class="footer-privacy-note">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Files are automatically deleted after 30 minutes.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       SEARCH MODAL
+       ========================================== -->
+  <div class="modal-backdrop" id="search-modal-backdrop" role="dialog" aria-modal="true" aria-label="Tool Search">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="search-modal-input" class="search-modal-input" placeholder="Search any document tool (e.g. Word, Split, Compress)...">
+        <kbd class="kbd-shortcut">ESC</kbd>
+      </div>
+      <div class="search-modal-results" id="search-modal-results">
+        <!-- Results populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/tools-config.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
