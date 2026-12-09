@@ -7,9 +7,9 @@
     "start": "node server.js",
     "dev": "node server.js",
     "test": "node test/testServices.js",
-    "samples:gen": "node test/generateSamples.js"
+    "samples:gen": "node test/generateSamples.js",
+    "build:exe": "pkg server.js --target node18-win-x64 --output fileora.exe"
   },
-    \"build:exe\": \"pkg server.js --target node18-win-x64 --output fileora.exe\",
   "keywords": [
     "pdf-converter",
     "word-to-pdf",
