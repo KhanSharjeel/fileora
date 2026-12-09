@@ -1,0 +1,45 @@
+========================================================================
+ FILEORA — ONLINE FILE CONVERTER & DOCUMENT TOOLS PLATFORM
+ Step-by-Step Setup & Running Guide for Moodle Submission
+========================================================================
+
+Thank you for reviewing the Fileora project! 
+
+Here are the simple steps to set up and run this application on your computer:
+
+------------------------------------------------------------------------
+ METHOD 1: Run the Standalone Executable (Easiest - No Installation Needed)
+------------------------------------------------------------------------
+1. Extract the downloaded ZIP file (`fileora-lightweight.zip`) to any folder on your computer.
+2. Open the extracted folder.
+3. Locate **`fileora.exe`** and double-click it.
+4. Open your web browser and go to:
+   👉 http://localhost:3000
+5. You can now use all PDF and document conversion tools instantly!
+
+------------------------------------------------------------------------
+ METHOD 2: Run from Source Code (Using Node.js)
+------------------------------------------------------------------------
+If you prefer to run the application from the Node.js source code:
+1. Ensure you have Node.js installed (v18 or higher recommended).
+2. Open your terminal/command prompt inside the project folder.
+3. Install the project dependencies by running:
+   npm install
+4. Start the server by running:
+   npm start
+5. Open your web browser and go to:
+   👉 http://localhost:3000
+
+------------------------------------------------------------------------
+ PROJECT STRUCTURE OVERVIEW
+------------------------------------------------------------------------
+- server.js            : Main Express backend server and API endpoints
+- public/              : Frontend HTML, CSS, JavaScript user interface
+- services/            : Document processing and conversion logic 
+                         (PDF to Word, Merge, Split, Compress, etc.)
+- test/                : Automated test scripts and sample test files
+- INSTRUCTIONS.txt     : Quick reference guide
+
+========================================================================
+Developed by: Khan Sharjeel (https://github.com/KhanSharjeel/fileora)
+========================================================================
