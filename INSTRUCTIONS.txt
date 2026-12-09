@@ -1,0 +1,49 @@
+========================================================================
+ FILEORA — ONLINE FILE CONVERTER & DOCUMENT TOOLS PLATFORM
+ Instructions for Running the Standalone Executable (.exe)
+========================================================================
+
+Thank you for reviewing the Fileora project! 
+
+IMPORTANT NOTE REGARDING GITHUB ZIP DOWNLOADS:
+If you downloaded this project by clicking "Download ZIP" on GitHub, 
+the "fileora.exe" file inside the ZIP folder might appear as a small 
+pointer file (due to GitHub Large File Storage restrictions on direct ZIPs).
+
+To run the application successfully, please follow one of the methods below:
+
+------------------------------------------------------------------------
+ METHOD 1: Download the Executable Directly from GitHub Releases (Recommended)
+------------------------------------------------------------------------
+1. Go to the GitHub repository page:
+   https://github.com/KhanSharjeel/fileora
+2. On the right-hand sidebar, click on **Releases** (or go to:
+   https://github.com/KhanSharjeel/fileora/releases).
+3. Download **fileora.exe** directly from the latest release assets.
+4. Double-click `fileora.exe` to run the server instantly!
+
+------------------------------------------------------------------------
+ METHOD 2: Clone the Repository via Git LFS
+------------------------------------------------------------------------
+If you have Git and Git LFS installed on your computer, clone the repository 
+to ensure the full binary is downloaded:
+   git lfs install
+   git clone https://github.com/KhanSharjeel/fileora.git
+   cd fileora
+   ./fileora.exe
+
+------------------------------------------------------------------------
+ METHOD 3: Run from Source Code (Alternative)
+------------------------------------------------------------------------
+If you have Node.js installed on your computer:
+1. Open a terminal in the project folder.
+2. Install dependencies:
+   npm install
+3. Start the application:
+   npm start
+4. Open your browser and navigate to:
+   http://localhost:3000
+
+========================================================================
+Enjoy using Fileora!
+========================================================================
